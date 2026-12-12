@@ -1,120 +1,53 @@
 # Hi, I'm Ignacio Robles
 
-> Software Engineer building cloud-native systems on Google Cloud.
+> Full-Stack, Cloud & AI Engineer building production AI agents and serverless systems on Google Cloud.
 
 ---
 
 ## About Me
 
-I'm a Software Engineer passionate about designing, building, and deploying cloud-native applications.
+I design, build, and deploy production AI agents and cloud-native applications on Google Cloud. My work focuses on taking AI out of fragile demos and turning it into reliable systems connected to real operational workflows, data pipelines, and human-in-the-loop approvals.
 
-I enjoy solving problems beyond writing code—designing architectures, connecting services, automating workflows, and delivering reliable systems that scale.
-
-My background in Data Science gives me a strong analytical foundation, while my current focus is backend development, cloud engineering, and AI-powered software.
+With a background in Data Science and Full-Stack engineering, I focus on system architecture, deterministic guardrails, evaluation loops, and serverless infrastructure that teams actually use in production.
 
 ---
 
-## Featured Projects
+## Featured Work
 
-### Cloud Analytics Platform
+### [seo-programmatic-agent](https://github.com/NachoRob/seo-programmatic-agent)
+Production AI agent built with **Google ADK**, **Gemini**, **MCP (Agent Registry)**, **Cloud Run**, **Firestore**, and **Google Chat**. Combines a deterministic scoring and validation engine, an independent LLM-as-a-judge, anti-duplication similarity checks, and human-in-the-loop approvals.
 
-Production-ready analytics platform built on Google Cloud using Cloud Run, Cloud Functions, Workflows, BigQuery, and automated pipelines.
+### Enterprise Cloud & AI Pipelines (GCP)
+Serverless data and agent workflows on Google Cloud (**Cloud Run**, **BigQuery**, **Firestore**, **Cloud Workflows**, **Vertex AI**, and **Google Chat**) built to automate reporting, data ingestion, and internal team operations.
 
-**Stack**
-Python • Google Cloud • BigQuery • Cloud Run • Workflows • Docker
-
----
-
-### SearchKit JS
-
-A web crawler built from scratch while learning modern JavaScript and backend development.
-
-**Stack**
-JavaScript • Node.js
+### [nachorobles.dev](https://nachorobles.dev) ([source](https://github.com/NachoRob/portfolio))
+Personal portfolio and engineering hub built with **Astro**.
 
 ---
 
-### Colitas Social Club
-
-A modern website developed with Astro and React.
-
-**Stack**
-Astro • React • CSS
-
----
-
-## Tech Stack
+## Core Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,nodejs,express,react,astro,gcp,docker,postgres,git,github,githubactions,fastapi,tensorflow" />
+  <img src="https://skillicons.dev/icons?i=python,ts,js,nodejs,react,astro,gcp,docker,postgres,fastapi,git,githubactions" />
 </p>
 
-
-Languages
-
-Python • JavaScript • SQL
-
-Backend
-
-Node.js • Express • FastAPI
-
-Frontend
-
-React • Astro • HTML • CSS
-
-Cloud
-
-Google Cloud
-Cloud Run
-Cloud Functions
-BigQuery
-Cloud Workflows
-Cloud Scheduler
-
-DevOps
-
-Docker
-Git
-GitHub
-GitHub Actions
-CI/CD
-
-AI & Data
-
-Pandas
-Scikit-Learn
-TensorFlow
-Vertex AI
-
-Databases
-
-PostgreSQL
-BigQuery
+- **AI & Agents:** Google ADK, Vertex AI, Gemini, MCP, Agent Registry, LLM-as-a-Judge & Evals
+- **Google Cloud:** Cloud Run, BigQuery, Firestore, Cloud Workflows, Cloud Functions, Secret Manager, IAM
+- **Backend & Web:** Python, TypeScript, FastAPI, Node.js, React, Astro, PostgreSQL, Docker
 
 ---
 
 ## Certifications
 
-Google Cloud Certified — Associate Cloud Engineer
-
-Google Cloud Certified — Cloud Digital Leader
-
-Data Scientist with Python — Desafío Latam
+- Google Cloud Certified: Associate Cloud Engineer
+- Google Cloud Certified: Cloud Digital Leader
 
 ---
 
-## What I'm Working On
+## Writing & Links
 
-- Building cloud-native applications on Google Cloud
-- Backend development with Node.js
-- Software architecture and distributed systems
-- CI/CD pipelines and cloud automation
-- AI-powered applications
-
----
-
-## Let's Connect
-
-[LinkedIn](https://www.linkedin.com/in/ignacioroblesr)
-
-[ignaciorob86@gmail.com](mailto:ignaciorob86@gmail.com)
+- Website: [nachorobles.dev](https://nachorobles.dev)
+- Technical Articles (English): [medium.com/@nachodevtech](https://medium.com/@nachodevtech)
+- LinkedIn: [linkedin.com/in/ignacioroblesr](https://www.linkedin.com/in/ignacioroblesr)
+- Tech Content (Spanish): [@nachodev.tech](https://www.instagram.com/nachodev.tech)
+- Email: [ignaciorob86@gmail.com](mailto:ignaciorob86@gmail.com)
