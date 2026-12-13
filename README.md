@@ -1,6 +1,6 @@
 # Hi, I'm Ignacio Robles
 
-> Full-Stack, Cloud & AI Engineer building production AI agents and serverless systems on Google Cloud.
+> Cloud & AI Engineer building production AI agents and serverless systems on Google Cloud.
 
 ---
 
